@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chgit-profile"
+version = "1.0.0"
+description = "A simple CLI to switch between multiple Git profiles and SSH keys."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+    { name = "Aniket Maithani" }
+]
+keywords = ["git", "ssh", "profile", "cli", "devtools"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Version Control :: Git",
+]
+dependencies = []
+
+[project.scripts]
+chgit-profile = "chgit_profile.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/aniketmaithani/chgit-profile"
+
+[tool.setuptools.packages.find]
+include = ["chgit_profile*"]
+exclude = ["tests*"]
